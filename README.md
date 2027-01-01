@@ -24,27 +24,28 @@ to store records, and is hosted on Google Apps Script.
 ## UI Prototype
 These screens are a UI prototype of the working app. All data is sample data.
 
-![Login](docs/screenshots/login.png)
-![All records](docs/screenshots/records.jpg)
-![Settings](docs/screenshots/settings.jpg)
+![Login](Docs/screenshots/Login.jpg)
+![All records](Docs/screenshots/records.jpg)
+![Settings](Docs/screenshots/settings.jpg)
 
 <details>
 <summary><b>📂 View all screens</b></summary>
 
 ### Records
-![Login error](docs/screenshots/login-error.jpg)
-![Filtered records](docs/screenshots/filtered.jpg)
-![No results](docs/screenshots/empty.jpg)
-![Add record](docs/screenshots/add-record.jpg)
-![Delete confirmation](docs/screenshots/delete-confirm.jpg)
+![Login error](Docs/screenshots/login-error.jpg)
+![Filtered records](Docs/screenshots/filtered.jpg)
+![No results](Docs/screenshots/empty.jpg)
+![Add record](Docs/screenshots/add-record.jpg)
+![Delete confirmation](Docs/screenshots/delete-confirm.jpg)
 
 ### Tags and settings
-![Tags](docs/screenshots/tags.jpg)
-![Rename tag](docs/screenshots/rename-tag.jpg)
-![Dark settings](docs/screenshots/settings-dark.jpg)
+![Tags](Docs/screenshots/tags.jpg)
+![Rename tag](Docs/screenshots/rename-tag.jpg)
+![Dark settings](Docs/screenshots/settings-dark.jpg)
 
 ### Mobile and navigation
-<img src="docs/screenshots/mobile.jpg" width="250" alt="Mobile records">
-<img src="docs/screenshots/mobile-menu.jpg" width="250" alt="Mobile menu">
+<img src="Docs/screenshots/mobile.jpg" width="250" alt="Mobile record">
+<br>
+<img src="Docs/screenshots/mobile-menu.jpg" width="250" alt="Mobile menu">
 
 </details>
