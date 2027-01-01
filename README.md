@@ -25,28 +25,26 @@ to store records, and is hosted on Google Apps Script.
 These screens are a UI prototype of the working app. All data is sample data.
 
 ![Login](docs/screenshots/login.png)
-![All records](docs/screenshots/records.png)
-![Settings](docs/screenshots/settings.png)
+![All records](docs/screenshots/records.jpg)
+![Settings](docs/screenshots/settings.jpg)
 
 <details>
 <summary><b>📂 View all screens</b></summary>
 
 ### Records
-![Login error](docs/screenshots/login-error.png)
-![Filtered records](docs/screenshots/filtered.png)
-![No results](docs/screenshots/empty.png)
-![Add record](docs/screenshots/add-record.png)
-![Delete confirmation](docs/screenshots/delete-confirm.png)
+![Login error](docs/screenshots/login-error.jpg)
+![Filtered records](docs/screenshots/filtered.jpg)
+![No results](docs/screenshots/empty.jpg)
+![Add record](docs/screenshots/add-record.jpg)
+![Delete confirmation](docs/screenshots/delete-confirm.jpg)
 
 ### Tags and settings
-![Tags](docs/screenshots/tags.png)
-![Rename tag](docs/screenshots/rename-tag.png)
-![Dark settings](docs/screenshots/settings-dark.png)
+![Tags](docs/screenshots/tags.jpg)
+![Rename tag](docs/screenshots/rename-tag.jpg)
+![Dark settings](docs/screenshots/settings-dark.jpg)
 
 ### Mobile and navigation
-<img src="docs/screenshots/mobile.png" width="250" alt="Mobile records">
-<img src="docs/screenshots/mobile-menu.png" width="250" alt="Mobile menu">
-
-![Navigation flow](docs/screenshots/flow.png)
+<img src="docs/screenshots/mobile.jpg" width="250" alt="Mobile records">
+<img src="docs/screenshots/mobile-menu.jpg" width="250" alt="Mobile menu">
 
 </details>
